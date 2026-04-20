@@ -1,0 +1,54 @@
+.graph-list {
+  list-style: none;
+}
+
+.graph-list li {
+  margin-bottom: 0.5rem;
+}
+
+.graph-item {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  background-color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.graph-item:hover {
+  background-color: #f0f0f0;
+  border-color: #ddd;
+}
+
+.graph-item.active {
+  background-color: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+.graph-title {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.graph-type {
+  font-size: 0.8rem;
+  opacity: 0.7;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+
+.graph-points {
+  font-size: 0.75rem;
+  opacity: 0.6;
+}
+
+.no-graphs {
+  color: #999;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.85rem;
+}

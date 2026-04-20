@@ -1,0 +1,25 @@
+{
+  "name": "dashboard-energia",
+  "version": "1.0.0",
+  "description": "Full-stack dashboard application for managing projects and graphs",
+  "scripts": {
+    "setup": "bash setup.sh",
+    "start": "docker-compose up -d",
+    "stop": "docker-compose down",
+    "logs": "docker-compose logs -f",
+    "backend-logs": "docker-compose logs -f backend",
+    "frontend-logs": "docker-compose logs -f frontend",
+    "backend-shell": "docker-compose exec backend sh",
+    "frontend-shell": "docker-compose exec frontend sh",
+    "db-shell": "docker-compose exec postgres psql -U dashboard_user -d dashboard_energia"
+  },
+  "dependencies": {
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3"
+  }
+}
